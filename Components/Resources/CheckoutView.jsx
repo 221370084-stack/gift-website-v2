@@ -16,7 +16,7 @@ import { useCart } from "@/Components/Resources/CartContext";
 const FREE_DELIVERY_THRESHOLD = 5999;
 const BASE_DELIVERY_FEE = 250;
 const NIGHT_DELIVERY_FEE = 500;
-const WHATSAPP_NUMBER = "923001234567"; // Apna WhatsApp number (92 + baghair 0 ke)
+const WHATSAPP_NUMBER = "923117433007"; // Apna WhatsApp number (92 + baghair 0 ke)
 
 const FALLBACK_IMG =
   "data:image/svg+xml;utf8," +
@@ -607,7 +607,7 @@ export default function CheckoutView() {
               </div>
 
               <p className="mt-2.5 flex items-start gap-1.5 text-xs font-medium text-[#9d2458]">
-                <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+               
                 <span>
                   {isFreeBaseDelivery
                     ? "Rs. 5,999 ya is se zyada ke order par delivery free hai—sirf Night Delivery select karne par + Rs. 500 extra charges lagenge."
